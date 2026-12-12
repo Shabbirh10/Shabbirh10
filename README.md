@@ -1,40 +1,55 @@
-# Hi, I’m Shabbir 👋
+# Hi, I’m Shabbir Hardwarewala 👋
 
-🎓 Computer Engineering undergraduate  
-💻 Full-Stack & AI/ML Developer  
-🚀 Passionate about building scalable systems and practical AI solutions
+**Software Development Engineer (Backend & Full-Stack) | Applied AI/ML Engineer**  
+📍 Dubai, UAE • 🎓 B.Tech in Computer Engineering (9.00 GPA)
 
----
-
-## 👨‍💻 About Me
-I’m a Computer Engineering student with hands-on experience in **backend development, machine learning, and applied AI**. I enjoy solving real-world problems by building clean, efficient, and scalable software systems.  
-
-I’ve worked on projects ranging from **medical image segmentation** to **ride-hailing backend platforms** and **on-device large language models**, focusing on practical implementation rather than theory alone.
+I build scalable multi-tenant backend systems, production RAG pipelines, and agentic AI workflows that solve real-world operational bottlenecks.
 
 ---
 
-## 🛠️ Technical Skills
-- **Languages:** Python, Java  
-- **Backend:** Spring Boot, REST APIs, JWT Authentication  
-- **Machine Learning:** PyTorch, MONAI, U-Net, NLP basics  
-- **AI/LLMs:** Hugging Face, Mistral-7B, ctransformers  
-- **Databases:** MySQL  
-- **Tools:** Git, GitHub, Streamlit  
+### 💼 Experience & Impact
 
-
-
-## 🎯 Interests
-- Full Stack system design
-- Applied machine learning
-- Scalable APIs
-- AI systems running on limited resources
+* **Software Development Engineer @ PreSolv360** *(Jun 2026 – Dec 2026)*
+  * Architected and normalized multi-tenant database schemas across **5,000+ legal cases**, eliminating cross-tenant data collisions.
+  * Boosted backend throughput by **40%** by resolving $N+1$ ORM query bottlenecks in a fault-tolerant eCourts ingestion engine.
+* **AI/ML Intern @ DronaPay** *(Feb 2026 – Mar 2026)*
+  * Orchestrated distributed **Camunda agentic workflows** on **Kubernetes** microservices for automated merchant risk assessment and fraud detection.
+  * Built a **ChromaDB RAG compliance agent** validating 50+ insurance policy rules alongside automated OCR JSON extraction pipelines.
+* **AI/ML Intern @ Atidan Technology** *(Nov 2025 – Jan 2026)*
+  * Engineered a Random Forest churn prediction pipeline achieving **80% recall** using SMOTE, Stratified K-Fold, and custom decision thresholds.
 
 ---
 
-## 📫 Let’s Connect
-- **GitHub:** https://github.com/Shabbirh10  
-- **LinkedIn:** (https://www.linkedin.com/in/shabbir-hardwarewala-14445b245/)
+### 🚀 Featured Projects
+
+* **[SmartSpend-AI](https://github.com/Shabbirh10/SmartSpend-AI)** — *Next.js, Flask, Scikit-Learn, Ollama (Llama 3), PostgreSQL*  
+  Personal finance platform automating **95% of transaction tagging** via Random Forest, featuring a Llama 3 Text-to-SQL engine and **40% faster** dashboard API latency.
+* **[InsightEngine](https://github.com/Shabbirh10/InsightEngine)** — *Python, FastAPI, Gemini 1.5 Pro, ChromaDB*  
+  Hybrid-search RAG research assistant indexing **500k+ tokens** with semantic chunking, delivering sub-second retrieval and a **30% boost** in Mean Reciprocal Rank (MRR).
+* **[vita (ResuMetrix)](https://github.com/Shabbirh10/vita)** — *Next.js, Django REST Framework, spaCy, Recharts*  
+  Full-stack NLP resume parser with a custom spaCy NER pipeline (**95%+ accuracy**) and interactive "Skill DNA" analytics that cut screening time by **40%**.
 
 ---
 
-⭐ Always open to learning, collaborating, and building impactful software.
+### 🛠️ Technical Stack
+
+* **Languages:** Python, TypeScript, JavaScript, Java, SQL
+* **Backend & Web:** FastAPI, Django (DRF), Flask, Next.js, React.js, REST APIs
+* **AI/ML & NLP:** PyTorch, TensorFlow, LangChain, Scikit-Learn, spaCy, ChromaDB, Ollama
+* **Data & Infrastructure:** PostgreSQL, Docker, Kubernetes, Pandas, NumPy, Git, Postman
+
+---
+
+### 🏆 Problem Solving & Certifications
+
+* **LeetCode:** Knight Badge (Top 25%) • Peak Contest Rank: **1,844 / 40,000+** ([Shabbir123](https://leetcode.com/u/Shabbir123/))
+* **HackerRank:** 4★ in Problem Solving (Data Structures & Algorithms)
+* **Certifications:** Postman API Test Automation • Google Skills MLOps for Generative AI
+
+---
+
+### 📫 Connect With Me
+
+* **LinkedIn:** [linkedin.com/in/shabbir-hardwarewala-14445b245](https://www.linkedin.com/in/shabbir-hardwarewala-14445b245/)
+* **Email:** hushab94@gmail.com
+* **Portfolio / GitHub:** [github.com/Shabbirh10](https://github.com/Shabbirh10)
