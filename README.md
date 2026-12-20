@@ -1,55 +1,59 @@
-# Hi, I’m Shabbir Hardwarewala 👋
+# Shabbir Hardwarewala
 
-**Software Development Engineer (Backend & Full-Stack) | Applied AI/ML Engineer**  
-📍 Dubai, UAE • 🎓 B.Tech in Computer Engineering (9.00 GPA)
+Software Development Engineer (Backend & Full-Stack) | Applied AI/ML Engineer  
+Dubai, UAE | B.Tech in Computer Engineering (9.00 GPA)
 
-I build scalable multi-tenant backend systems, production RAG pipelines, and agentic AI workflows that solve real-world operational bottlenecks.
-
----
-
-### 💼 Experience & Impact
-
-* **Software Development Engineer @ PreSolv360** *(Jun 2026 – Dec 2026)*
-  * Architected and normalized multi-tenant database schemas across **5,000+ legal cases**, eliminating cross-tenant data collisions.
-  * Boosted backend throughput by **40%** by resolving $N+1$ ORM query bottlenecks in a fault-tolerant eCourts ingestion engine.
-* **AI/ML Intern @ DronaPay** *(Feb 2026 – Mar 2026)*
-  * Orchestrated distributed **Camunda agentic workflows** on **Kubernetes** microservices for automated merchant risk assessment and fraud detection.
-  * Built a **ChromaDB RAG compliance agent** validating 50+ insurance policy rules alongside automated OCR JSON extraction pipelines.
-* **AI/ML Intern @ Atidan Technology** *(Nov 2025 – Jan 2026)*
-  * Engineered a Random Forest churn prediction pipeline achieving **80% recall** using SMOTE, Stratified K-Fold, and custom decision thresholds.
+I build backend systems, RAG pipelines, and agentic workflows. Most of my work sits at the intersection of distributed engineering and practical AI.
 
 ---
 
-### 🚀 Featured Projects
+### Experience
 
-* **[SmartSpend-AI](https://github.com/Shabbirh10/SmartSpend-AI)** — *Next.js, Flask, Scikit-Learn, Ollama (Llama 3), PostgreSQL*  
-  Personal finance platform automating **95% of transaction tagging** via Random Forest, featuring a Llama 3 Text-to-SQL engine and **40% faster** dashboard API latency.
-* **[InsightEngine](https://github.com/Shabbirh10/InsightEngine)** — *Python, FastAPI, Gemini 1.5 Pro, ChromaDB*  
-  Hybrid-search RAG research assistant indexing **500k+ tokens** with semantic chunking, delivering sub-second retrieval and a **30% boost** in Mean Reciprocal Rank (MRR).
-* **[vita (ResuMetrix)](https://github.com/Shabbirh10/vita)** — *Next.js, Django REST Framework, spaCy, Recharts*  
-  Full-stack NLP resume parser with a custom spaCy NER pipeline (**95%+ accuracy**) and interactive "Skill DNA" analytics that cut screening time by **40%**.
+**Software Development Engineer at PreSolv360** *(Jun 2026 - Dec 2026)*  
+Normalized multi-tenant database schemas across 5,000+ legal cases to prevent cross-tenant data collisions. Built a fault-tolerant eCourts ingestion engine with scheduled cron refreshes, and increased backend API throughput by 40% by tracking down and fixing N+1 ORM query bottlenecks.
 
----
+**AI Agent Intern at DronaPay** *(Feb 2026 - Mar 2026)*  
+Worked on distributed Camunda agentic workflows running on Kubernetes microservices for merchant risk and fraud detection. Built OCR JSON extraction with automated key-value validation for medical documents, plus a ChromaDB RAG agent to validate 50+ insurance policy compliance rules.
 
-### 🛠️ Technical Stack
-
-* **Languages:** Python, TypeScript, JavaScript, Java, SQL
-* **Backend & Web:** FastAPI, Django (DRF), Flask, Next.js, React.js, REST APIs
-* **AI/ML & NLP:** PyTorch, TensorFlow, LangChain, Scikit-Learn, spaCy, ChromaDB, Ollama
-* **Data & Infrastructure:** PostgreSQL, Docker, Kubernetes, Pandas, NumPy, Git, Postman
+**AI/ML Intern at Atidan Technology** *(Nov 2025 - Jan 2026)*  
+Built a Random Forest customer churn prediction model that reached 80% recall. Automated missing-value imputation, outlier handling, SMOTE balancing, and Stratified K-Fold cross-validation, then tuned classification thresholds to reduce false negatives.
 
 ---
 
-### 🏆 Problem Solving & Certifications
+### Projects
 
-* **LeetCode:** Knight Badge (Top 25%) • Peak Contest Rank: **1,844 / 40,000+** ([Shabbir123](https://leetcode.com/u/Shabbir123/))
-* **HackerRank:** 4★ in Problem Solving (Data Structures & Algorithms)
-* **Certifications:** Postman API Test Automation • Google Skills MLOps for Generative AI
+**[Waypoint](https://github.com/Shabbirh10/Waypoint)** (*Go, PostgreSQL, PostGIS, Redis, Next.js, AWS*)  
+Real-time fleet dispatch system that queries up to 25 nearby drivers within a 5 km radius using Redis geospatial indexing and PostGIS, preventing double assignments under contention with Redis locks and transactions. Benchmarked 50 order requests with 25 active drivers and 5 concurrent workers at 8.7 ms median and 103 ms p95 latency.
+
+**[Sanad](https://github.com/Shabbirh10/Sanad)** (*Python, FastAPI, LangGraph, PostgreSQL, pgvector, Next.js, TypeScript*)  
+Bilingual (Arabic/English) compliance review agent for PDF, DOCX, Markdown, and text policies using hybrid dense/lexical search, reranking, evidence-check refinement, and page-level citations. Achieved 100% citation/status accuracy and 93.8% context recall across English, Arabic, and mixed-language test cases.
+
+**[LedgerCore](https://github.com/Shabbirh10/LedgerCore)** (*Go, PostgreSQL, Redis, Kafka/Redpanda, Docker*)  
+Multi-currency ledger implementing double-entry accounting in minor units across AED, USD, EUR, and INR with ordered lock acquisition, PostgreSQL transactions, and 24-hour Redis idempotency. Supports cross-currency FX swaps and async Kafka/Redpanda webhooks with HMAC-SHA256 signing, exponential backoff retries, and a dead-letter queue.
 
 ---
 
-### 📫 Connect With Me
+### Technical Stack
 
-* **LinkedIn:** [linkedin.com/in/shabbir-hardwarewala-14445b245](https://www.linkedin.com/in/shabbir-hardwarewala-14445b245/)
-* **Email:** hushab94@gmail.com
-* **Portfolio / GitHub:** [github.com/Shabbirh10](https://github.com/Shabbirh10)
+**Languages:** Python, Go, SQL, TypeScript, JavaScript  
+**Backend & Frameworks:** Django, FastAPI, Flask, React.js, Node.js/Next.js, REST APIs  
+**AI/ML & DevOps:** PyTorch, TensorFlow, LangChain, Scikit-Learn, spaCy, Ollama, Docker, Kubernetes, AWS, Git, Postman  
+**Databases & Tools:** PostgreSQL, PostGIS, pgvector, Redis, Kafka/Redpanda, ChromaDB
+
+---
+
+### Problem Solving & Certifications
+
+* **LeetCode:** Knight Badge (Top 25%), Peak Contest Rank: 1,844 / 40,000+ ([Shabbir123](https://leetcode.com/u/Shabbir123/))
+* **HackerRank:** 4-star in Problem Solving (Data Structures & Algorithms)
+* **Competitions:** Rank 496 / 2,000 in CosmoComet (BIT)
+* **Certifications:** Postman Academy Automated API Testing, ML Operations for Generative AI (Google Skills)
+
+---
+
+### Contact
+
+* LinkedIn: [shabbir-hardwarewala-14445b245](https://www.linkedin.com/in/shabbir-hardwarewala-14445b245/)
+* Email: hushab94@gmail.com
+* GitHub: [Shabbirh10](https://github.com/Shabbirh10)
+```[cite: 1]
